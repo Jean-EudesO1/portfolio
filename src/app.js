@@ -44,6 +44,20 @@ $$('[data-proto]').forEach((b) => b.addEventListener('click', () => {
   $('.proto-cadre').innerHTML = `<p>Le prototype se charge. Si rien ne s'affiche, utilisez « Ouvrir dans un onglet ».</p><iframe title="Prototype ${b.dataset.nom}" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=${encodeURIComponent(url)}"></iframe>`;
   ouvrir(d);
 }));
+/* Démo de N'ZUE : la liste suit la vidéo, chaque étape y ramène */
+{
+  const d = $('#film'), v = $('video', d), etapes = $$('[data-t]', d), pause = $('#film-pause');
+  const suivre = () => { let k = 0; etapes.forEach((b, i) => { if (v.currentTime + 0.05 >= +b.dataset.t) k = i; }); etapes.forEach((b, i) => (i === k ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current'))); };
+  const lire = () => v.play().catch(() => {});
+  $('#film-nzue').addEventListener('click', () => { ouvrir(d); v.currentTime = 0; suivre(); lire(); });
+  etapes.forEach((b) => b.addEventListener('click', () => { v.currentTime = +b.dataset.t; suivre(); lire(); }));
+  pause.addEventListener('click', () => (v.paused ? lire() : v.pause()));
+  v.addEventListener('click', () => (v.paused ? lire() : v.pause()));
+  v.addEventListener('timeupdate', suivre);
+  v.addEventListener('play', () => { pause.textContent = 'Pause'; });
+  v.addEventListener('pause', () => { pause.textContent = v.ended ? 'Revoir' : 'Reprendre'; });
+  d.addEventListener('close', () => v.pause());
+}
 $('#demo-nzue').addEventListener('click', () => ouvrir($('#demande')));
 $$('[data-copier]').forEach((b) => b.addEventListener('click', async () => {
   try { await navigator.clipboard.writeText('jeaneudesaka260@gmail.com'); b.textContent = 'Adresse copiée'; }
