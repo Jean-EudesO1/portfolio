@@ -189,6 +189,8 @@ dialog::backdrop{background:rgba(3,37,26,.94)}
 .fermer{min-height:44px;padding:0 18px;background:var(--mangue);color:var(--sapin);border:0;border-radius:4px 20px 4px 20px;font:700 1rem/1 var(--texte);cursor:pointer}
 #visionneuse .fermer{position:absolute;right:20px;top:20px;z-index:2}
 .fleche{width:56px;height:56px;border:0;border-radius:50%;background:var(--foret);color:var(--blanc);cursor:pointer;display:grid;place-items:center}.fleche svg{width:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#demande{width:min(640px,92vw);margin:auto;background:var(--mangue);color:var(--sapin);border-radius:8px 90px 8px 90px}
+.demande{display:grid;gap:18px;justify-items:start;padding:clamp(28px,6vw,56px)}.demande h2{font-size:clamp(32px,5.5vw,52px)}.demande-mail{font-weight:700;overflow-wrap:anywhere}.demande .actions{margin-top:6px}.demande .fermer{padding:0;background:none;text-decoration:underline;text-underline-offset:4px}
 #prototype{width:min(1000px,96vw);height:94dvh;margin:auto;background:var(--foret);border-radius:8px 40px 8px 40px;overflow:hidden}
 #prototype[open]{display:flex;flex-direction:column}
 .proto-tete{display:flex;align-items:center;gap:20px;padding:14px 18px}.proto-tete strong{font:800 24px/1 var(--titre);margin-right:auto}

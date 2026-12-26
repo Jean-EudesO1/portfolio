@@ -44,11 +44,12 @@ $$('[data-proto]').forEach((b) => b.addEventListener('click', () => {
   $('.proto-cadre').innerHTML = `<p>Le prototype se charge. Si rien ne s'affiche, utilise « Ouvrir dans un onglet ».</p><iframe title="Prototype ${b.dataset.nom}" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=${encodeURIComponent(url)}"></iframe>`;
   ouvrir(d);
 }));
-$('#copier').addEventListener('click', async (e) => {
-  try { await navigator.clipboard.writeText('jeaneudesaka260@gmail.com'); e.target.textContent = 'Adresse copiée'; }
-  catch { e.target.textContent = 'Copie impossible ici'; }
-  setTimeout(() => { e.target.textContent = "Copier l'adresse"; }, 2200);
-});
+$('#demo-nzue').addEventListener('click', () => ouvrir($('#demande')));
+$$('[data-copier]').forEach((b) => b.addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText('jeaneudesaka260@gmail.com'); b.textContent = 'Adresse copiée'; }
+  catch { b.textContent = 'Copie impossible ici'; }
+  setTimeout(() => { b.textContent = "Copier l'adresse"; }, 2200);
+}));
 
 /* ---------- Mise en scène ---------- */
 const CARTES = [['eco', 1.58], ['sell1', 0.461], ['affiche-lundi', 0.8], ['portail', 1.58], ['brobro1', 0.462], ['affiche-moto', 0.8], ['agl', 1.58], ['energi1', 0.46], ['affiche-jardin', 0.915]]
