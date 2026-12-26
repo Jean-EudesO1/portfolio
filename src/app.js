@@ -41,7 +41,7 @@ vis.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') montrer(rang
 $$('[data-proto]').forEach((b) => b.addEventListener('click', () => {
   const d = $('#prototype'), url = b.dataset.proto;
   $('strong', d).textContent = b.dataset.nom; $('a', d).href = url;
-  $('.proto-cadre').innerHTML = `<iframe title="Prototype ${b.dataset.nom}" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=${encodeURIComponent(url)}"></iframe>`;
+  $('.proto-cadre').innerHTML = `<p>Le prototype se charge. Si rien ne s'affiche, utilise « Ouvrir dans un onglet ».</p><iframe title="Prototype ${b.dataset.nom}" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=${encodeURIComponent(url)}"></iframe>`;
   ouvrir(d);
 }));
 $('#copier').addEventListener('click', async (e) => {
