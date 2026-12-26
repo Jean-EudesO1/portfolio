@@ -6,7 +6,7 @@ import {
 } from 'three';
 
 const L = 2.1, H = 2.97;                       // format A, comme une vraie feuille
-const C = { vert: '#00a656', sapin: '#03251a', foret: '#074d33', menthe: '#cdf3da', pomme: '#8fdc6a', mangue: '#ffc52e', blanc: '#f7fff9' };
+const C = { vert: '#00a656', sapin: '#03251a', foret: '#074d33', menthe: '#cdf3da', pomme: '#8fdc6a', mangue: '#ffc52e', papier: '#fff3dc', corail: '#ff8364', lagune: '#1f3fb0', blanc: '#f7fff9' };
 const RAYON = 1.578, ECART = 0.728;            // la feuille d'arbre : deux cercles qui se croisent
 
 function toile(dessin) {
@@ -34,12 +34,14 @@ function nervures(x, w, h, s, n) {
   x.stroke();
 }
 const recto = () => toile((x, w, h, s) => {
-  x.fillStyle = C.menthe; x.fillRect(0, 0, w, h);
+  x.fillStyle = C.papier; x.fillRect(0, 0, w, h);
+  x.fillStyle = C.corail; x.beginPath(); x.arc(0, h, s * 0.98, 0, 7); x.fill();
+  x.fillStyle = C.lagune; x.fillRect(w - s * 0.34, h * 0.52, s * 0.34, h * 0.26);
   x.fillStyle = C.mangue; x.beginPath(); x.arc(w * 0.7, h * 0.27, s * 0.56, 0, 7); x.fill();
   x.save(); contour(x, w, h, s); x.clip();
   x.fillStyle = C.foret; x.fillRect(0, 0, w / 2, h);
   x.fillStyle = '#12bd68'; x.fillRect(w / 2, 0, w / 2, h);
-  x.strokeStyle = C.menthe; x.lineWidth = 15; x.lineCap = 'round'; nervures(x, w, h, s, 7);
+  x.strokeStyle = C.papier; x.lineWidth = 15; x.lineCap = 'round'; nervures(x, w, h, s, 7);
   x.restore();
   x.fillStyle = C.sapin; x.font = "900 92px Anybody"; x.textBaseline = 'alphabetic';
   x.fillText('Recto', 62, 142); x.textAlign = 'right'; x.fillText('Design', w - 62, h - 74);

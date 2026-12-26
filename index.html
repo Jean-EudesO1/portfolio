@@ -25,7 +25,7 @@
     <a href="#profil">Profil</a>
     <a href="#contact">Contact</a>
   </nav>
-  <a class="btn btn-petit" href="https://portfolio-jeaneudesaka.netlify.app/cv-jean-eudes-aka.pdf" target="_blank" rel="noopener">CV</a>
+  <a class="btn btn-petit btn-cv" href="https://portfolio-jeaneudesaka.netlify.app/cv-jean-eudes-aka.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M4 21h16"/></svg>Mon CV</a>
 </header>
 
 <main>
@@ -36,7 +36,7 @@
     <canvas id="feuille" role="img" aria-label="Une feuille de papier en 3D : une affiche au recto, du code au verso"></canvas>
     <div class="accroche">
       <p>Développeur et designer à Abidjan. Je dessine l'écran, l'affiche, puis j'écris le code qui les fait vivre.</p>
-      <div class="actions"><a class="btn" href="#code">Voir mes projets</a><a class="btn btn-ligne" href="#design">Voir mes affiches</a></div>
+      <div class="actions"><a class="btn" href="#code">Voir mes projets</a><a class="btn btn-cv" href="https://portfolio-jeaneudesaka.netlify.app/cv-jean-eudes-aka.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M4 21h16"/></svg>Télécharger mon CV</a></div>
     </div>
     <ol class="recit">
       <li class="pas pas-d"><h2>Tout part d'une feuille.</h2><p>Au recto, je dessine : affiches, interfaces, parcours. Je cherche ce que l'œil attrape en premier.</p></li>
@@ -89,7 +89,7 @@
     <div class="projet-vue"><div class="compteur" aria-hidden="true"><img src="assets/img/nzue.webp" width="700" height="700" loading="lazy" alt=""><div class="rouleaux"><i>0</i><i>0</i><i>3</i><i>7</i><i>8</i><i class="rouge">4</i></div></div></div>
   </article>
 
-  <article class="projet p-portail" data-ton="sombre">
+  <article class="projet p-portail" data-ton="clair">
     <div class="projet-texte">
       <h3>Portail de concours</h3>
       <p class="genre">Plateforme web</p>
@@ -114,7 +114,7 @@
   </article>
 </div>
 
-<section class="autres" data-ton="sombre">
+<section class="autres" data-ton="clair">
   <h2>Pendant mon stage chez Synent Technologies</h2>
   <ul class="lignes">
     <li><a href="https://github.com/Jean-EudesO1/synent-task8-courseplatform-jeaneudes" target="_blank" rel="noopener"><strong>Plateforme de cours</strong><span>Catalogue, comptes et administration</span><em>React, Express, MongoDB</em></a></li>
@@ -144,7 +144,7 @@
   <p class="cadre">Réalisés pendant ma formation UI/UX et développement mobile chez DigiFemmes, en 2026.</p>
 </section>
 
-<section class="mur" id="affiches" data-ton="sombre" aria-label="Affiches">
+<section class="mur" id="affiches" data-ton="clair" aria-label="Affiches">
   <div class="mur-cadre">
     <div class="rail">
       <div class="mur-titre"><h2>Les affiches</h2><p>Clique sur une affiche pour la voir en grand.</p></div>
@@ -165,36 +165,43 @@
 
 <!-- Profil -->
 <section class="profil" id="profil" data-ton="clair">
-  <p class="profil-fond" aria-hidden="true">Aka</p>
-  <img class="portrait" src="assets/img/portrait.webp" width="805" height="730" loading="lazy" alt="Portrait de Jean-Eudes Aka, chemise bleue et cravate jaune">
+  <figure class="cadre-photo">
+    <span class="cadre-dos" aria-hidden="true"></span>
+    <div class="cadre-face"><span class="soleil" aria-hidden="true"></span><svg class="palmes" viewBox="0 0 500 620" aria-hidden="true"><g fill="none" stroke-width="7" stroke-linecap="round"><path d="M40 620C30 470 40 350 96 230M44 520C10 480 -10 450 -20 400M44 520C90 470 120 440 128 390M40 420C6 380 -6 350 -14 300M46 420C90 370 112 340 122 300M60 330C30 290 24 270 24 230M64 330C100 290 130 280 150 236"/><path d="M462 620C472 500 462 400 412 300M460 540C500 500 516 470 526 420M458 540C410 490 390 460 384 420M458 450C496 410 506 380 512 340M452 450C410 400 392 380 380 340M438 370C470 330 474 310 474 270M432 370C396 330 372 320 354 286"/></g></svg><img class="portrait" src="assets/img/portrait.webp" width="805" height="730" loading="lazy" alt="Portrait de Jean-Eudes Aka, chemise bleue et cravate jaune"></div>
+    <figcaption><strong>Jean-Eudes Aka</strong>Étudiant en TWIN, ESATIC</figcaption>
+  </figure>
   <div class="profil-texte">
     <h2>Un profil technique, une vision créative.</h2>
-    <p>Je suis étudiant en Licence Technologie du Web et Images Numériques à l'ESATIC, et graphiste de ma promotion, l'IT13. J'aime les projets qui répondent à un vrai besoin d'ici : l'eau, l'électricité, l'école, le travail.</p>
-    <p>Mon objectif : devenir développeur full-stack et livrer des produits fiables, bien pensés et agréables à utiliser.</p>
-    <dl><div><dt>Je cherche</dt><dd>Un stage en développement ou en design</dd></div><div><dt>Où</dt><dd>Abidjan</dd></div><div><dt>Langues</dt><dd>Français, anglais</dd></div></dl>
+    <p>Étudiant en Licence Technologie du Web et Images Numériques à l'ESATIC depuis 2024, je conçois et développe des applications web et mobiles.</p>
+    <p>Mon objectif : devenir développeur full-stack et créer des produits fiables, bien pensés et agréables à utiliser.</p>
+    <ul class="traits"><li>Français</li><li>Anglais</li><li>Esprit d'équipe</li><li>Autonomie</li><li>Curiosité</li></ul>
+    <a class="carte-cv" href="https://portfolio-jeaneudesaka.netlify.app/cv-jean-eudes-aka.pdf" target="_blank" rel="noopener"><span class="page" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>Télécharger mon CV</strong>En PDF</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M4 21h16"/></svg></a>
   </div>
 </section>
 
-<section class="tuiles" data-ton="sombre">
+<section class="tuiles" data-ton="clair">
   <div class="tuiles-tete"><h2>Mes outils</h2><p>Retourne une feuille pour voir à quoi l'outil m'a servi.</p></div>
   <ul id="tuiles"></ul>
 </section>
 
-<section class="parcours" data-ton="clair">
+<section class="parcours" id="parcours" data-ton="sombre">
   <h2>Parcours</h2>
-  <ol>
-    <li><span>Depuis 2024</span><div><h3>Licence TWIN, Technologie du Web et Images Numériques</h3><p>ESATIC, Abidjan</p></div></li>
-    <li><span>2026</span><div><h3>Stage en développement web</h3><p>Synent Technologies. Quatre projets livrés.</p></div></li>
-    <li><span>Mai à août 2026</span><div><h3>GENIE, cohorte 2</h3><p>DigiFemmes, avec GGGI et KOICA. Entrepreneuriat vert, développement mobile et design UI/UX. N'ZUE sélectionné pour la grande finale.</p></div></li>
-    <li><span>2024</span><div><h3>Baccalauréat série C</h3><p>Lycée Moderne d'Abengourou, mention Assez Bien</p></div></li>
-  </ol>
+  <div class="tige-zone">
+    <svg class="tige" aria-hidden="true"><path class="tige-fond"/><path class="tige-trait"/></svg>
+    <ol>
+      <li style="--c:var(--mangue)"><span class="pousse" aria-hidden="true"></span><div class="etape"><span class="date">2024</span><h3>Baccalauréat série C</h3><p>Lycée Moderne d'Abengourou, mention Assez Bien</p></div></li>
+      <li style="--c:var(--corail)"><span class="pousse" aria-hidden="true"></span><div class="etape"><span class="date">Depuis 2024</span><h3>Licence TWIN</h3><p>Technologie du Web et Images Numériques, à l'ESATIC</p></div></li>
+      <li style="--c:var(--ciel)"><span class="pousse" aria-hidden="true"></span><div class="etape"><span class="date">Mai à août 2026</span><h3>GENIE, cohorte 2</h3><p>DigiFemmes, avec GGGI et KOICA. Développement mobile, UI/UX et entrepreneuriat vert. N'ZUE en grande finale.</p></div></li>
+      <li style="--c:var(--pomme)"><span class="pousse" aria-hidden="true"></span><div class="etape"><span class="date">2026</span><h3>Stage en développement web</h3><p>Synent Technologies, quatre projets livrés</p></div></li>
+    </ol>
+  </div>
 </section>
 </main>
 
-<footer class="contact" id="contact" data-ton="sombre">
+<footer class="contact" id="contact" data-ton="clair">
   <h2 class="geant" data-large>On tourne <br>la page ?</h2>
   <p class="contact-intro">Un stage, un projet, une affiche à faire : écris-moi.</p>
-  <div class="contact-mail"><a href="mailto:elysee.aka2024@esatic.edu.ci">elysee.aka2024@esatic.edu.ci</a><button class="btn btn-ligne" type="button" id="copier">Copier l'adresse</button></div>
+  <div class="contact-mail"><a href="mailto:jeaneudesaka260@gmail.com">jeaneudesaka260@gmail.com</a><button class="btn btn-ligne" type="button" id="copier">Copier l'adresse</button><a class="btn btn-cv" href="https://portfolio-jeaneudesaka.netlify.app/cv-jean-eudes-aka.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M4 21h16"/></svg>Télécharger mon CV</a></div>
   <ul><li><a href="https://github.com/Jean-EudesO1" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/jean-eudes-aka-6241b137a/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://fr.pinterest.com/elyseeaka0411/" target="_blank" rel="noopener">Pinterest</a></li></ul>
   <p class="fin">© 2026 Jean-Eudes Aka</p>
 </footer>

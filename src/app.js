@@ -16,14 +16,14 @@ $('#pin-nombre').textContent = PINTEREST.nombre; $('#pin-legende').textContent =
 
 /* ---------- Outils : recto le nom, verso l'usage ---------- */
 const OUTILS = [
-  ['Kotlin', "Les applications N'ZUE et Brobro Space"], ['Figma', "Les prototypes Sell'Ivoire et EnergiMed", 1],
-  ['Django', 'Le portail de concours et AGL'], ['Jetpack Compose', "Tous les écrans de N'ZUE et de Brobro Space"],
-  ['JavaScript', 'Eco-Douahou, la météo, la liste de tâches'], ['Canva', "Les affiches de la CCEE et des services de livraison", 1],
-  ['React', 'La plateforme de cours, reliée à une API Express'], ['HTML et CSS', 'Tous mes sites, celui-ci compris'],
-  ['UI/UX', 'Parcours, maquettes et tests, appris chez DigiFemmes', 1], ['Python', 'Le moteur du portail et d\'AGL'],
-  ['Java, Spring Boot', 'En apprentissage, avec des projets personnels'], ['Git et GitHub', 'Tout mon code, et le travail en équipe']
+  ['Kotlin', ['kotlin'], "Les applications N'ZUE et Brobro Space"], ['Android', ['android'], "N'ZUE et Brobro Space, pensées pour nos téléphones"],
+  ['Jetpack Compose', ['jetpackcompose'], "Tous les écrans de N'ZUE et de Brobro Space"], ['Figma', ['figma'], "Les prototypes Sell'Ivoire et EnergiMed"],
+  ['Django', ['django'], 'Le portail de concours et AGL'], ['Python', ['python'], "Le moteur du portail et d'AGL"],
+  ['JavaScript', ['javascript'], 'Eco-Douahou, la météo, la liste de tâches'], ['React', ['react'], 'La plateforme de cours, reliée à une API Express'],
+  ['HTML et CSS', ['html5', 'css3'], 'Tous mes sites, celui-ci compris'], ['Canva', ['canva'], 'Mes affiches pour la CCEE et les services de livraison'],
+  ['Java, Spring Boot', ['java', 'spring'], 'En apprentissage, avec des projets personnels'], ['Git et GitHub', ['git', 'github'], "Tout mon code, et le travail en équipe"]
 ];
-$('#tuiles').innerHTML = OUTILS.map(([n, u, d]) => `<li><button type="button" class="tuile${d ? ' d' : ''}" aria-pressed="false"><span class="face">${n}</span><span class="dos">${u}</span></button></li>`).join('');
+$('#tuiles').innerHTML = OUTILS.map(([n, l, u]) => `<li><button type="button" class="tuile" aria-pressed="false"><span class="face"><b>${l.map((x) => `<img src="assets/logos/${x}.svg" alt="" width="68" height="68" loading="lazy">`).join('')}</b>${n}</span><span class="dos">${u}</span></button></li>`).join('');
 $$('.tuile').forEach((b) => b.addEventListener('click', () => b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true')));
 
 /* ---------- Fenêtres ---------- */
@@ -45,7 +45,7 @@ $$('[data-proto]').forEach((b) => b.addEventListener('click', () => {
   ouvrir(d);
 }));
 $('#copier').addEventListener('click', async (e) => {
-  try { await navigator.clipboard.writeText('elysee.aka2024@esatic.edu.ci'); e.target.textContent = 'Adresse copiée'; }
+  try { await navigator.clipboard.writeText('jeaneudesaka260@gmail.com'); e.target.textContent = 'Adresse copiée'; }
   catch { e.target.textContent = 'Copie impossible ici'; }
   setTimeout(() => { e.target.textContent = "Copier l'adresse"; }, 2200);
 });
@@ -54,8 +54,18 @@ $('#copier').addEventListener('click', async (e) => {
 const CARTES = [['eco', 1.58], ['sell1', 0.461], ['affiche-lundi', 0.8], ['portail', 1.58], ['brobro1', 0.462], ['affiche-moto', 0.8], ['agl', 1.58], ['energi1', 0.46], ['affiche-jardin', 0.915]]
   .map(([n, r]) => [`assets/img/${n}.webp`, r]);
 
+/* Trace la tige du parcours à la bonne hauteur, en passant par chaque étape */
+function tracerTige() {
+  const z = $('.tige-zone'), w = z.clientWidth, h = z.clientHeight, m = petit(), x = m ? 18 : w / 2, a = m ? 0 : 24;
+  const y = [0, ...$$('.parcours li').map((l) => l.offsetTop + l.offsetHeight / 2), h + 40];
+  const px = (i) => x + (i % 2 ? -a : a); let d = `M${px(0)} ${y[0]}`;                      // la tige penche du côté opposé à la feuille
+  for (let i = 1; i < y.length; i++) { const e = (y[i] - y[i - 1]) / 2.2, s = m ? (i % 2 ? 16 : -14) : 0; d += ` C${px(i - 1) + s} ${y[i - 1] + e} ${px(i) + s} ${y[i] - e} ${px(i)} ${y[i]}`; }
+  $$('.tige path').forEach((p) => { p.setAttribute('d', d); p.setAttribute('pathLength', 1); }); $('.tige-trait').style.strokeDasharray = 1;
+}
+
 async function demarrer() {
   try { await Promise.race([Promise.all([document.fonts.load('900 90px Anybody', 'Recto'), document.fonts.load('500 40px "JetBrains Mono"', 'code')]), new Promise((r) => setTimeout(r, 2500))]); } catch { /* polices de secours */ }
+  tracerTige(); addEventListener('resize', tracerTige);
   let f = null;
   if (!calme) try { f = creerFeuille($('#feuille'), CARTES); } catch { /* pas de WebGL : version simple */ }
   if (!f) { document.documentElement.classList.add('calme'); }
@@ -100,7 +110,7 @@ async function demarrer() {
     entre('.pas-g', 2.65); sort('.pas-g', 3.6);
     // On la découpe en feuille d'arbre, les projets poussent
     tl.to(e, { ry: Math.PI * 2 + 0.2, x: m ? 0 : 0.5, ech: m ? 0.72 : 0.84, duration: 1 }, 3.65)
-      .to(plateau, { backgroundColor: '#cdf3da', duration: 0.6, ease: 'none' }, 3.75)
+      .to(plateau, { backgroundColor: '#ffd3c6', duration: 0.6, ease: 'none' }, 3.75)
       .to(e, { coupe: 1, duration: 0.6 }, 4.05).to(e, { pousse: 1, duration: 0.9, ease: 'back.out(1.3)' }, 4.25);
     entre('.pas-c', 4.4);
     tl.to(e, { part: 0.12, duration: 0.8, ease: 'none' }, 5.2);
@@ -126,8 +136,20 @@ async function demarrer() {
     gsap.fromTo(a, { xPercent: 70, rotation: 0, yPercent: 0 }, { xPercent: 0, rotation: -7, yPercent: 5, ease: 'none', scrollTrigger: st });
     gsap.fromTo(c, { xPercent: -70, rotation: 0, yPercent: 0 }, { xPercent: 0, rotation: 7, yPercent: 5, ease: 'none', scrollTrigger: { ...st } });
   });
-  gsap.fromTo('.profil-fond', { fontStretch: '50%' }, { fontStretch: petit() ? '96%' : '84%', ease: 'none', scrollTrigger: { trigger: '.profil', start: 'top 90%', end: 'top top', scrub: 0.4 } });
-  gsap.from('.portrait', { yPercent: 18, ease: 'none', scrollTrigger: { trigger: '.profil', start: 'top 80%', end: 'top top', scrub: 0.4 } });
+  /* Le portrait : le cadre pivote, le soleil se lève derrière */
+  const lever = { trigger: '.cadre-photo', start: 'top 85%', end: 'top 20%', scrub: 0.5 };
+  gsap.fromTo('.cadre-dos', { rotation: 6 }, { rotation: -7, ease: 'none', scrollTrigger: lever });
+  gsap.from('.soleil', { yPercent: 85, scale: 0.7, ease: 'none', scrollTrigger: { ...lever } });
+  gsap.from('.portrait', { yPercent: 14, ease: 'none', scrollTrigger: { ...lever } });
+  /* Le parcours : la tige pousse, chaque étape ouvre sa feuille */
+  gsap.fromTo('.tige-trait', { strokeDashoffset: 1 }, { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: '.tige-zone', start: 'top 62%', end: 'bottom 62%', scrub: 0.4 } });
+  $$('.parcours li').forEach((li, i) => {
+    const cote = !petit() && i % 2 ? -1 : 1, st = { trigger: li, start: 'center 66%', toggleActions: 'play none none reverse' };
+    gsap.timeline({ scrollTrigger: st })
+      .from($('.pousse', li), { scale: 0, rotation: cote * 70, duration: 0.9, ease: 'back.out(1.8)' })
+      .from($('.date', li), { scale: 0.4, autoAlpha: 0, duration: 0.5, ease: 'back.out(2)' }, 0.15)
+      .from($$('h3,p', li), { x: cote * 70, autoAlpha: 0, duration: 0.7, stagger: 0.09, ease: 'power3.out' }, 0.2);
+  });
   /* Le compteur de N'ZUE tourne */
   const chiffres = $$('.rouleaux i'), fin = 3784, c = { v: 3120 };
   gsap.to(c, { v: fin, duration: 2.2, ease: 'power2.out', onUpdate: () => String(Math.round(c.v)).padStart(6, '0').split('').forEach((n, i) => { chiffres[i].textContent = n; }), scrollTrigger: { trigger: '.compteur', start: 'top 75%' } });
