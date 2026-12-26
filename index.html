@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jean-Eudes Aka, développeur et designer à Abidjan</title>
+<meta name="description" content="Jean-Eudes Aka, étudiant à l'ESATIC. Recto, je dessine des interfaces et des affiches. Verso, je code des sites et des applications.">
+<meta name="theme-color" content="#00a656">
+<meta property="og:title" content="Jean-Eudes Aka, développeur et designer">
+<meta property="og:description" content="Recto, le design. Verso, le code. Mes projets sont à essayer en ligne.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/feuille.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="saut" href="#code">Aller aux projets</a>
+
+<header class="barre" data-ton="clair">
+  <a class="marque" href="#accueil" aria-label="Jean-Eudes Aka, retour au début"><svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 0C22 9 22 23 12 32 2 23 2 9 12 0Z" fill="currentColor"/><path d="M12 7V32M12 15l5-4M12 21l6-5M12 18l-5-4M12 24l-6-5" stroke="var(--creux)" stroke-width="1.6" fill="none"/></svg><span>Jean-Eudes Aka</span></a>
+  <nav aria-label="Navigation principale">
+    <a href="#code">Code</a>
+    <a href="#design">Design</a>
+    <a href="#profil">Profil</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-petit" href="https://portfolio-jeaneudesaka.netlify.app/cv-jean-eudes-aka.pdf" target="_blank" rel="noopener">CV</a>
+</header>
+
+<main>
+<!-- La feuille -->
+<section class="scene" id="accueil" aria-label="Présentation">
+  <div class="plateau">
+    <h1 class="nom"><span class="nom-g">Jean</span><span class="tiret">-</span><span class="nom-d">Eudes</span></h1>
+    <canvas id="feuille" role="img" aria-label="Une feuille de papier en 3D : une affiche au recto, du code au verso"></canvas>
+    <div class="accroche">
+      <p>Développeur et designer à Abidjan. Je dessine l'écran, l'affiche, puis j'écris le code qui les fait vivre.</p>
+      <div class="actions"><a class="btn" href="#code">Voir mes projets</a><a class="btn btn-ligne" href="#design">Voir mes affiches</a></div>
+    </div>
+    <ol class="recit">
+      <li class="pas pas-d"><h2>Tout part d'une feuille.</h2><p>Au recto, je dessine : affiches, interfaces, parcours. Je cherche ce que l'œil attrape en premier.</p></li>
+      <li class="pas pas-g"><h2>Au verso, je code.</h2><p>Sites en Django ou en JavaScript, applications Android en Kotlin. Ce qui était dessiné se met à marcher.</p></li>
+      <li class="pas pas-c"><h2>Et les idées poussent.</h2><p>Un jeu de quartier, un suivi de l'eau, un portail de concours. Tout est à essayer plus bas.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Code -->
+<section class="titre-section" id="code" data-ton="sombre">
+  <h2 class="geant" data-large>Verso <br>le code</h2>
+  <p>Cinq projets à ouvrir, puis ceux de mon stage. Les démos tournent avec des données fictives.</p>
+</section>
+
+<div class="pile">
+  <article class="projet p-eco" data-ton="clair">
+    <div class="projet-texte">
+      <h3>Eco-Douahou</h3>
+      <p class="genre">Jeu web, projet d'équipe à l'ESATIC</p>
+      <p>On trie les déchets, on nourrit les poubelles et le quartier reprend ses couleurs. Trois niveaux : Treichville, Plateau et Yopougon. C'était mon tout premier site ; je l'ai repris de zéro.</p>
+      <p class="outils">JavaScript, GSAP, SVG</p>
+      <div class="actions"><a class="btn" href="https://jean-eudeso1.github.io/Eco-douahou/" target="_blank" rel="noopener">Jouer en ligne</a><a class="btn btn-ligne" href="https://github.com/Jean-EudesO1/Eco-douahou" target="_blank" rel="noopener">Voir le code</a></div>
+      <p class="credit">Avec Yann Alla, Ahevole Christ et Henckollas</p>
+    </div>
+    <div class="projet-vue"><figure class="ecran"><img src="assets/img/eco.webp" width="1360" height="860" alt="Accueil du jeu Eco-Douahou, trois poubelles souriantes devant une rue colorée"></figure></div>
+  </article>
+
+  <article class="projet p-brobro" data-ton="sombre">
+    <div class="projet-texte">
+      <h3>Brobro Space</h3>
+      <p class="genre">Application Android, projet d'équipe</p>
+      <p>Celui qui cherche un coup de main trouve celui qui sait faire. On publie une mission en trois étapes, on choisit un prestataire, on discute dans l'application.</p>
+      <p class="outils">Kotlin, Jetpack Compose, Material 3</p>
+      <div class="actions"><a class="btn" href="demos/brobro/index.html" target="_blank" rel="noopener">Essayer l'aperçu</a></div>
+      <p class="credit">Aperçu interactif, données fictives. Code de l'équipe, dépôt privé.</p>
+    </div>
+    <div class="projet-vue eventail"><figure class="tel"><img src="assets/img/brobro2.webp" width="600" height="1298" loading="lazy" alt="Détail d'une mission dans Brobro Space"></figure><figure class="tel"><img src="assets/img/brobro1.webp" width="600" height="1298" loading="lazy" alt="Accueil côté client de Brobro Space"></figure><figure class="tel"><img src="assets/img/brobro3.webp" width="600" height="1298" loading="lazy" alt="Messagerie de Brobro Space"></figure></div>
+  </article>
+
+  <article class="projet p-nzue" data-ton="clair">
+    <div class="projet-texte">
+      <h3>N'ZUE</h3>
+      <p class="genre">Application Android, finaliste du programme GENIE</p>
+      <p>Le ménage photographie son compteur d'eau, l'application lit les chiffres, suit la consommation, estime le coût en FCFA et signale ce qui est anormal.</p>
+      <p class="outils">Kotlin, Jetpack Compose, Room, ML Kit, Gemini</p>
+      <div class="actions"><a class="btn" href="#contact">Demander une démo</a></div>
+      <p class="credit">Dépôt privé</p>
+    </div>
+    <div class="projet-vue"><div class="compteur" aria-hidden="true"><img src="assets/img/nzue.webp" width="700" height="700" loading="lazy" alt=""><div class="rouleaux"><i>0</i><i>0</i><i>3</i><i>7</i><i>8</i><i class="rouge">4</i></div></div></div>
+  </article>
+
+  <article class="projet p-portail" data-ton="sombre">
+    <div class="projet-texte">
+      <h3>Portail de concours</h3>
+      <p class="genre">Plateforme web</p>
+      <p>Un candidat dépose son dossier en ligne et suit la réponse ; l'équipe trie, complète, accepte. J'avais commencé ce projet à l'école en 2025, je l'ai refait en entier.</p>
+      <p class="outils">Python, Django</p>
+      <div class="actions"><a class="btn" href="https://portail-concours.onrender.com" target="_blank" rel="noopener">Ouvrir la démo</a><a class="btn btn-ligne" href="https://github.com/Jean-EudesO1/portail-concours" target="_blank" rel="noopener">Voir le code</a></div>
+      <p class="credit">La première ouverture peut prendre une minute, le serveur se réveille.</p>
+    </div>
+    <div class="projet-vue"><figure class="ecran"><img src="assets/img/portail.webp" width="1360" height="860" loading="lazy" alt="Accueil du portail : déposez votre dossier de concours sans faire la queue"></figure></div>
+  </article>
+
+  <article class="projet p-agl" data-ton="clair">
+    <div class="projet-texte">
+      <h3>AGL</h3>
+      <p class="genre">Gestion d'académie, projet de groupe</p>
+      <p>Les notes, l'appel et les cours au même endroit. Trois espaces : élève, enseignant, administration, chacun avec ses droits.</p>
+      <p class="outils">Python, Django</p>
+      <div class="actions"><a class="btn" href="https://agl-gestion-academie.onrender.com" target="_blank" rel="noopener">Ouvrir la démo</a><a class="btn btn-ligne" href="https://github.com/Jean-EudesO1/agl-gestion-academie" target="_blank" rel="noopener">Voir le code</a></div>
+      <p class="credit">Avec Aymeric. La première ouverture peut prendre une minute.</p>
+    </div>
+    <div class="projet-vue"><figure class="ecran"><img src="assets/img/agl.webp" width="1360" height="860" loading="lazy" alt="Espace élève d'AGL avec la moyenne, les cours du jour et les devoirs"></figure></div>
+  </article>
+</div>
+
+<section class="autres" data-ton="sombre">
+  <h2>Pendant mon stage chez Synent Technologies</h2>
+  <ul class="lignes">
+    <li><a href="https://github.com/Jean-EudesO1/synent-task8-courseplatform-jeaneudes" target="_blank" rel="noopener"><strong>Plateforme de cours</strong><span>Catalogue, comptes et administration</span><em>React, Express, MongoDB</em></a></li>
+    <li><a href="https://github.com/Jean-EudesO1/synent-task7-restaurant-jeaneudes" target="_blank" rel="noopener"><strong>Saveurs d'Ivoire</strong><span>Site de quatre pages pour un restaurant fictif</span><em>HTML, CSS, JavaScript</em></a></li>
+    <li><a href="https://github.com/Jean-EudesO1/synent-task6-weatherapp-jeaneudes" target="_blank" rel="noopener"><strong>Ma météo</strong><span>La météo d'une ville, erreurs réseau comprises</span><em>JavaScript, Open-Meteo</em></a></li>
+    <li><a href="https://github.com/Jean-EudesO1/synent-task5-todoapp-jeaneudes" target="_blank" rel="noopener"><strong>Liste de tâches</strong><span>Tout reste en mémoire dans le navigateur</span><em>JavaScript</em></a></li>
+  </ul>
+</section>
+
+<!-- Design -->
+<section class="titre-section recto" id="design" data-ton="clair">
+  <h2 class="geant" data-large>Recto <br>le design</h2>
+  <p>Deux applications à manipuler comme si elles existaient, et les affiches que je fais pour ceux qui m'entourent.</p>
+</section>
+
+<section class="protos" data-ton="clair" aria-label="Prototypes">
+  <article class="proto proto-sell">
+    <div class="phones"><figure class="tel"><img src="assets/img/sell2.webp" width="640" height="1387" loading="lazy" alt="Fiche produit de Sell'Ivoire"></figure><figure class="tel"><img src="assets/img/sell1.webp" width="640" height="1387" loading="lazy" alt="Accueil de Sell'Ivoire"></figure><figure class="tel"><img src="assets/img/sell4.webp" width="640" height="1387" loading="lazy" alt="Messages de Sell'Ivoire"></figure></div>
+    <div class="proto-texte"><h3>Sell'Ivoire</h3><p>Une place de marché pour acheter et vendre du matériel informatique, et discuter le prix avec le vendeur.</p>
+    <div class="actions"><button class="btn" type="button" data-proto="https://www.figma.com/proto/uUdkmJ4Fwcl8YI90FMuvzT/Untitled?node-id=2136-36&amp;starting-point-node-id=2136%3A36&amp;page-id=2135%3A9&amp;scaling=scale-down" data-nom="Sell'Ivoire">Essayer le prototype</button><a class="btn btn-ligne" href="https://www.figma.com/design/uUdkmJ4Fwcl8YI90FMuvzT/Untitled?node-id=2135-9" target="_blank" rel="noopener">Ouvrir dans Figma</a></div></div>
+  </article>
+  <article class="proto proto-energi">
+    <div class="phones"><figure class="tel"><img src="assets/img/energi2.webp" width="640" height="1391" loading="lazy" alt="Alerte de coupure dans EnergiMed"></figure><figure class="tel"><img src="assets/img/energi1.webp" width="640" height="1391" loading="lazy" alt="Accueil d'EnergiMed, une coupure est prévue"></figure><figure class="tel"><img src="assets/img/energi4.webp" width="640" height="1391" loading="lazy" alt="Historique des coupures dans EnergiMed"></figure></div>
+    <div class="proto-texte"><h3>EnergiMed</h3><p>Une pharmacie apprend qu'une coupure de courant arrive, et sait quoi vérifier avant : le groupe, les médicaments sensibles, les données.</p>
+    <div class="actions"><button class="btn" type="button" data-proto="https://www.figma.com/proto/p2i0Y6tjoQPuh1g3GDS1ux/EnergiMED_DigiFemmes?node-id=78-3&amp;starting-point-node-id=78%3A3&amp;scaling=scale-down" data-nom="EnergiMed">Essayer le prototype</button><a class="btn btn-ligne" href="https://www.figma.com/design/p2i0Y6tjoQPuh1g3GDS1ux/EnergiMED_DigiFemmes?node-id=78-2" target="_blank" rel="noopener">Ouvrir dans Figma</a></div></div>
+  </article>
+  <p class="cadre">Réalisés pendant ma formation UI/UX et développement mobile chez DigiFemmes, en 2026.</p>
+</section>
+
+<section class="mur" id="affiches" data-ton="sombre" aria-label="Affiches">
+  <div class="mur-cadre">
+    <div class="rail">
+      <div class="mur-titre"><h2>Les affiches</h2><p>Clique sur une affiche pour la voir en grand.</p></div>
+      <button type="button" class="aff" style="--h:.78;--r:-1.5deg;--y:0%"><img src="assets/img/affiche-lundi.webp" width="736" height="920" loading="lazy" alt="Lundi de Pâques, Communauté catholique des étudiants de l'ESATIC"></button>
+      <button type="button" class="aff" style="--h:.56;--r:2deg;--y:14%"><img src="assets/img/affiche-cloture.webp" width="736" height="736" loading="lazy" alt="Grande clôture, Communauté catholique des étudiants de l'ESATIC"></button>
+      <button type="button" class="aff" style="--h:.74;--r:-.6deg;--y:-3%"><img src="assets/img/affiche-moto.webp" width="736" height="920" loading="lazy" alt="Location de moto pour livreurs"></button>
+      <button type="button" class="aff" style="--h:.68;--r:1.4deg;--y:6%"><img src="assets/img/affiche-jardin.webp" width="736" height="804" loading="lazy" alt="Le Jardin des Oliviers, 8e édition"></button>
+      <button type="button" class="aff" style="--h:.52;--r:-2.4deg;--y:-10%"><img src="assets/img/affiche-bientot.webp" width="736" height="736" loading="lazy" alt="Coming soon, annonce du Jardin des Oliviers"></button>
+      <button type="button" class="aff" style="--h:.78;--r:.8deg;--y:2%"><img src="assets/img/affiche-paques.webp" width="736" height="920" loading="lazy" alt="Bonne fête de Pâques, Communauté catholique des étudiants de l'ESATIC"></button>
+      <button type="button" class="aff" style="--h:.56;--r:-1.6deg;--y:12%"><img src="assets/img/affiche-schamma.webp" width="736" height="736" loading="lazy" alt="Schamma Multiservice, création de compte Yango moto"></button>
+      <button type="button" class="aff" style="--h:.76;--r:1.2deg;--y:-2%"><img src="assets/img/affiche-gtl.webp" width="736" height="1031" loading="lazy" alt="GTL Service, devenez conducteur VTC"></button>
+      <button type="button" class="aff" style="--h:.74;--r:-1deg;--y:3%"><img src="assets/img/affiche-yango.webp" width="736" height="1041" loading="lazy" alt="Partenaire Yango, comptes moto, cargo et vélo"></button>
+      <button type="button" class="aff" style="--h:.54;--r:2deg;--y:-9%"><img src="assets/img/affiche-messe.webp" width="736" height="663" loading="lazy" alt="Messe d'entrée, Communauté catholique des étudiants de l'ESATIC"></button>
+      <a class="pin" href="https://fr.pinterest.com/elyseeaka0411/" target="_blank" rel="noopener"><span class="pin-nombre" id="pin-nombre">11</span><span class="pin-legende" id="pin-legende">affiches épinglées sur Pinterest, sous le nom Ely_Design</span><span class="btn">Voir mon Pinterest</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Profil -->
+<section class="profil" id="profil" data-ton="clair">
+  <p class="profil-fond" aria-hidden="true">Aka</p>
+  <img class="portrait" src="assets/img/portrait.webp" width="805" height="730" loading="lazy" alt="Portrait de Jean-Eudes Aka, chemise bleue et cravate jaune">
+  <div class="profil-texte">
+    <h2>Un profil technique, une vision créative.</h2>
+    <p>Je suis étudiant en Licence Technologie du Web et Images Numériques à l'ESATIC, et graphiste de ma promotion, l'IT13. J'aime les projets qui répondent à un vrai besoin d'ici : l'eau, l'électricité, l'école, le travail.</p>
+    <p>Mon objectif : devenir développeur full-stack et livrer des produits fiables, bien pensés et agréables à utiliser.</p>
+    <dl><div><dt>Je cherche</dt><dd>Un stage en développement ou en design</dd></div><div><dt>Où</dt><dd>Abidjan</dd></div><div><dt>Langues</dt><dd>Français, anglais</dd></div></dl>
+  </div>
+</section>
+
+<section class="tuiles" data-ton="sombre">
+  <div class="tuiles-tete"><h2>Mes outils</h2><p>Retourne une feuille pour voir à quoi l'outil m'a servi.</p></div>
+  <ul id="tuiles"></ul>
+</section>
+
+<section class="parcours" data-ton="clair">
+  <h2>Parcours</h2>
+  <ol>
+    <li><span>Depuis 2024</span><div><h3>Licence TWIN, Technologie du Web et Images Numériques</h3><p>ESATIC, Abidjan</p></div></li>
+    <li><span>2026</span><div><h3>Stage en développement web</h3><p>Synent Technologies. Quatre projets livrés.</p></div></li>
+    <li><span>Mai à août 2026</span><div><h3>GENIE, cohorte 2</h3><p>DigiFemmes, avec GGGI et KOICA. Entrepreneuriat vert, développement mobile et design UI/UX. N'ZUE sélectionné pour la grande finale.</p></div></li>
+    <li><span>2024</span><div><h3>Baccalauréat série C</h3><p>Lycée Moderne d'Abengourou, mention Assez Bien</p></div></li>
+  </ol>
+</section>
+</main>
+
+<footer class="contact" id="contact" data-ton="sombre">
+  <h2 class="geant" data-large>On tourne <br>la page ?</h2>
+  <p class="contact-intro">Un stage, un projet, une affiche à faire : écris-moi.</p>
+  <div class="contact-mail"><a href="mailto:elysee.aka2024@esatic.edu.ci">elysee.aka2024@esatic.edu.ci</a><button class="btn btn-ligne" type="button" id="copier">Copier l'adresse</button></div>
+  <ul><li><a href="https://github.com/Jean-EudesO1" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/jean-eudes-aka-6241b137a/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://fr.pinterest.com/elyseeaka0411/" target="_blank" rel="noopener">Pinterest</a></li></ul>
+  <p class="fin">© 2026 Jean-Eudes Aka</p>
+</footer>
+
+<dialog id="visionneuse" aria-label="Affiche en grand"><button type="button" class="fermer" data-fermer>Fermer</button><button type="button" class="fleche avant" aria-label="Affiche précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><figure><img alt=""><figcaption></figcaption></figure><button type="button" class="fleche apres" aria-label="Affiche suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></dialog>
+<dialog id="prototype" aria-label="Prototype"><div class="proto-tete"><strong></strong><a target="_blank" rel="noopener">Ouvrir dans un onglet</a><button type="button" class="fermer" data-fermer>Fermer</button></div><div class="proto-cadre"></div></dialog>
+
+<noscript><style>.pas,.accroche{opacity:1!important;visibility:visible!important}</style></noscript>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

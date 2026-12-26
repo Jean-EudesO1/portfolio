@@ -1,0 +1,1 @@
+{"name":"portfolio-jean-eudes","version":"1.0.0","private":true,"scripts":{"build":"esbuild src/app.js --bundle --minify --target=es2020 --outfile=assets/app.js","dev":"esbuild src/app.js --bundle --outfile=assets/app.js --servedir=."},"dependencies":{"gsap":"^3.15.1","lenis":"^1","three":"^0.188.0"},"devDependencies":{"esbuild":"*"}}
