@@ -79,11 +79,12 @@ h1,h2,h3{font-family:var(--titre);font-weight:850;line-height:.95;letter-spacing
 .ecran{width:112%;overflow:hidden;will-change:transform}
 .projet:nth-child(odd) .ecran{justify-self:start;border-radius:10px 0 0 70px}.projet:nth-child(even) .ecran{justify-self:end;border-radius:0 70px 10px 0}
 .ecran img{width:100%}
-.p-eco{background:var(--mangue);z-index:1}
-.p-brobro{background:var(--lagune);color:var(--blanc);z-index:2}
-.p-nzue{background:var(--ciel);z-index:3}
-.p-portail{background:var(--corail);z-index:4}
-.p-agl{background:var(--vert);z-index:5}
+.p-eliha{background:#e6cfae;--enc:#3b2112;z-index:1}
+.p-eco{background:var(--mangue);z-index:2}
+.p-brobro{background:var(--lagune);color:var(--blanc);z-index:3}
+.p-nzue{background:var(--ciel);z-index:4}
+.p-portail{background:var(--corail);z-index:5}
+.p-agl{background:var(--vert);z-index:6}
 .p-brobro{--enc:var(--blanc);--sur:var(--sapin)}
 .tel{width:clamp(130px,17vw,270px);border-radius:clamp(20px,2.4vw,38px);overflow:hidden;background:#fff;border:clamp(5px,.5vw,8px) solid var(--sapin);will-change:transform}
 .eventail,.phones{display:flex;justify-content:center;align-items:center}
